@@ -7,3 +7,4 @@ data/
 .settings/
 .project
 .classpath
+app.log
